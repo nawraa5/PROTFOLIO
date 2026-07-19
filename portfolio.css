@@ -1,0 +1,59 @@
+body{
+    background-color: grey;
+    color: white;
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 20px;
+}
+
+header{
+    text-align: center;
+}
+
+h1{
+   margin-bottom: 20px;
+}
+
+nav{
+    margin-bottom: 20px;
+}
+
+nav a,footer a{
+    color: green;
+    text-decoration: none;
+
+}
+
+nav a:hover,footer a:hover{
+    text-decoration: underline;
+}
+
+figure{
+    text-align: center;
+    margin:0;
+}
+img{
+    width: 450px;
+    max-width: 100%;
+    height: auto;
+
+}
+
+
+#about{
+    width: 80%;
+    margin: 20px auto;
+    text-align: center;
+
+}
+
+p{
+    line-height: 1.7;
+}
+
+
+footer{
+    text-align:center;
+    margin-top: 30px;
+
+}
